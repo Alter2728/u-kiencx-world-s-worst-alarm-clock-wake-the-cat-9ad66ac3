@@ -12,7 +12,7 @@ A giant orange cat curled into a donut around the nightstand, blissfully asleep 
 python3 main.py
 ```
 
-Writes `/output/entry.png` (1024x1024 PNG, deterministic).
+Writes `/output/entry.png` (1024x1024 JPEG, deterministic).
 
 ---
 
