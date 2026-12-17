@@ -7,7 +7,7 @@ are written on every run.
 The gag: a giant orange cat has curled itself into a donut around
 the whole nightstand and stolen the pillow, blissfully asleep,
 while the tiny alarm clock beside its ear screams and waves its
-arms in total panic. Frantic effort, zero effect -- the world's
+arms in complete panic. Frantic effort, zero effect -- the world's
 most useless alarm clock, defeated by one very comfortable cat.
 No text, letters or numbers anywhere in the picture.
 """
